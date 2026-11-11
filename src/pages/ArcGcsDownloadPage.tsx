@@ -4,7 +4,7 @@ import {
 } from '@ant-design/icons';
 import type { ReactNode } from 'react';
 import {
-  ARC_GCS_DOWNLOAD_VERSION,
+  ARC_GCS_DOWNLOAD_VERSIONS,
   arcGcsDownloadUrls,
   type ArcGcsDownloadPlatform,
   type ArcGcsDownloadUrls,
@@ -27,9 +27,9 @@ const platformIcons: Record<(typeof platformOrder)[number], ReactNode> = {
 };
 
 const heroSrcSet = [
-  `${assetPath('/media/arc-gcs/download/hero-1280.webp')} 1280w`,
-  `${assetPath('/media/arc-gcs/download/hero-1920.webp')} 1920w`,
-  `${assetPath('/media/arc-gcs/download/hero-2560.webp')} 2560w`,
+  `${assetPath('/media/arc-gcs/download/hero-clean-1280.webp')} 1280w`,
+  `${assetPath('/media/arc-gcs/download/hero-clean-1920.webp')} 1920w`,
+  `${assetPath('/media/arc-gcs/download/hero-clean-2560.webp')} 2560w`,
 ].join(', ');
 
 export default function ArcGcsDownloadPage({
@@ -52,23 +52,27 @@ export default function ArcGcsDownloadPage({
           className="arc-gcs-download-hero"
           aria-labelledby="arc-gcs-download-title"
         >
-          <picture aria-hidden="true">
-            <source
-              type="image/webp"
-              srcSet={heroSrcSet}
-              sizes="100vw"
-            />
-            <img
-              src={assetPath('/media/arc-gcs/download/hero-1920.webp')}
-              srcSet={heroSrcSet}
-              sizes="100vw"
-              alt=""
-              width="2560"
-              height="1440"
-              loading="eager"
-              decoding="async"
-            />
-          </picture>
+          <div className="arc-gcs-download-hero-visual">
+            <picture aria-hidden="true">
+              <source
+                type="image/webp"
+                srcSet={heroSrcSet}
+                sizes="100vw"
+              />
+              <img
+                src={assetPath('/media/arc-gcs/download/hero-clean-1920.webp')}
+                srcSet={heroSrcSet}
+                sizes="100vw"
+                alt=""
+                width="2560"
+                height="1440"
+                loading="eager"
+                decoding="async"
+              />
+            </picture>
+
+            <p className="arc-gcs-download-release-heading">{copy.releaseHeading}</p>
+          </div>
 
           <div className="arc-gcs-download-hero-actions">
             <header className="arc-gcs-download-live-copy">
@@ -77,7 +81,11 @@ export default function ArcGcsDownloadPage({
               <p>{copy.summary}</p>
               <span className="arc-gcs-download-version">
                 <span>{copy.versionLabel}</span>
-                <strong>{ARC_GCS_DOWNLOAD_VERSION}</strong>
+                <strong>
+                  {platformOrder.map((platform) =>
+                    `${copy.platforms[platform].name} ${ARC_GCS_DOWNLOAD_VERSIONS[platform]}`,
+                  ).join(' / ')}
+                </strong>
               </span>
             </header>
 
@@ -103,7 +111,10 @@ export default function ArcGcsDownloadPage({
                     key={platform}
                   >
                     {platformIcons[platform]}
-                    <span>{platformCopy.name}</span>
+                    <span>
+                      {platformCopy.name}
+                      <small>{ARC_GCS_DOWNLOAD_VERSIONS[platform]}</small>
+                    </span>
                   </a>
                 ) : (
                   <button
@@ -115,7 +126,10 @@ export default function ArcGcsDownloadPage({
                     key={platform}
                   >
                     {platformIcons[platform]}
-                    <span>{platformCopy.name}</span>
+                    <span>
+                      {platformCopy.name}
+                      <small>{ARC_GCS_DOWNLOAD_VERSIONS[platform]}</small>
+                    </span>
                   </button>
                 );
               })}

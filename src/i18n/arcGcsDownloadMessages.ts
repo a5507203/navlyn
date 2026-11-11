@@ -21,6 +21,7 @@ export interface ArcGcsDownloadCopy {
   heroKicker: string;
   title: string;
   summary: string;
+  releaseHeading: string;
   versionLabel: string;
   platformSectionLabel: string;
   availableNotice: string;
@@ -34,12 +35,13 @@ export interface ArcGcsDownloadCopy {
 
 export const arcGcsDownloadMessages: Record<Locale, ArcGcsDownloadCopy> = {
   zh: {
-    seoTitle: '下载 ARC GCS v1.0.0 | Navlyn 航链科技',
+    seoTitle: '下载 ARC GCS | Navlyn 航链科技',
     seoDescription:
       '获取 ARC GCS Windows、macOS 与 Android 客户端发布状态，并查看安装、连接、离线使用和航线导出常见问题。',
     heroKicker: 'ARC GCS SOFTWARE',
     title: '下载 ARC GCS',
-    summary: '选择适合的操作平台，下载 ARC GCS v1.0.0。',
+    summary: '选择适合的操作平台，下载最新版 ARC GCS。',
+    releaseHeading: 'Download the latest ARC GCS',
     versionLabel: '当前版本',
     platformSectionLabel: 'ARC GCS 平台下载',
     availableNotice: '选择平台下载安装',
@@ -126,12 +128,13 @@ export const arcGcsDownloadMessages: Record<Locale, ArcGcsDownloadCopy> = {
     ],
   },
   en: {
-    seoTitle: 'Download ARC GCS v1.0.0 | Navlyn',
+    seoTitle: 'Download ARC GCS | Navlyn',
     seoDescription:
       'Check ARC GCS release availability for Windows, macOS, and Android, then review common questions about installation, connection, offline use, and route export.',
     heroKicker: 'ARC GCS SOFTWARE',
     title: 'Download ARC GCS',
-    summary: 'Choose your operating platform and download ARC GCS v1.0.0.',
+    summary: 'Choose your operating platform and download the latest ARC GCS.',
+    releaseHeading: 'Download the latest ARC GCS',
     versionLabel: 'Current version',
     platformSectionLabel: 'ARC GCS platform downloads',
     availableNotice: 'Choose a platform to download',

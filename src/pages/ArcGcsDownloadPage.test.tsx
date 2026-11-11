@@ -44,7 +44,9 @@ describe('ArcGcsDownloadPage', () => {
     expect(
       screen.getByRole('heading', { level: 1, name: '下载 ARC GCS' }),
     ).toBeInTheDocument();
-    expect(screen.getByText('v1.0.0')).toBeInTheDocument();
+    expect(screen.getByText('v1.0.6')).toBeInTheDocument();
+    expect(screen.getByText('v1.0.18')).toBeInTheDocument();
+    expect(screen.queryByText('v1.0.0')).not.toBeInTheDocument();
     expect(
       Array.from(
         document.querySelectorAll<HTMLElement>(

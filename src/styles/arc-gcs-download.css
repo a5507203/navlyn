@@ -60,6 +60,35 @@ cards, invented compatibility claims, or decorative motion.
   transform: translateX(-50%);
 }
 
+.arc-gcs-download-hero-visual {
+  position: relative;
+}
+
+.arc-gcs-download-release-heading {
+  position: absolute;
+  top: 55.5%;
+  left: 0;
+  width: 100%;
+  margin: 0;
+  color: var(--arc-download-text);
+  font-size: clamp(12px, 1.65vw, 34px);
+  font-weight: 700;
+  line-height: 1.3;
+  text-align: center;
+}
+
+.arc-gcs-download-platform-action > span:not(.anticon) {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+}
+
+.arc-gcs-download-platform-action small {
+  font-size: 0.65em;
+  font-weight: 500;
+}
+
 .arc-gcs-download-live-copy {
   position: absolute;
   width: 1px;
@@ -334,6 +363,7 @@ cards, invented compatibility claims, or decorative motion.
 
   .arc-gcs-download-version {
     display: flex;
+    flex-wrap: wrap;
     align-items: baseline;
     gap: 7px;
     margin-top: 13px;

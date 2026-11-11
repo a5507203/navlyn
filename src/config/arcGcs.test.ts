@@ -1,15 +1,19 @@
 import { describe, expect, it, vi } from 'vitest';
 import {
   ARC_GCS_DOWNLOAD_PAGE_PATH,
-  ARC_GCS_DOWNLOAD_VERSION,
+  ARC_GCS_DOWNLOAD_VERSIONS,
   resolveArcGcsDownloadUrl,
   resolveArcGcsDownloadUrls,
 } from './arcGcs';
 
 describe('ARC GCS download configuration', () => {
-  it('exposes one canonical download route and version', () => {
+  it('exposes the canonical download route and independent platform versions', () => {
     expect(ARC_GCS_DOWNLOAD_PAGE_PATH).toBe('/downloads/arc-gcs');
-    expect(ARC_GCS_DOWNLOAD_VERSION).toBe('v1.0.0');
+    expect(ARC_GCS_DOWNLOAD_VERSIONS).toEqual({
+      windows: 'v1.0.6',
+      macos: 'v1.0.6',
+      android: 'v1.0.18',
+    });
   });
 
   it('returns undefined when a download URL has not been configured', () => {

@@ -1,0 +1,26 @@
+{
+  "tag": "arc-gcs-2026-11-11",
+  "assets": {
+    "windows": {
+      "version": "1.0.6",
+      "file": "ArcGCS_1.0.6.exe",
+      "size": 88792634,
+      "sha256": "5300cf3ae391bb0c5f802353eae030a4d2ca20e910c726971709769e9e75851a",
+      "url": "https://github.com/a5507203/navlyn/releases/download/arc-gcs-2026-11-11/ArcGCS_1.0.6.exe"
+    },
+    "macos": {
+      "version": "1.0.6",
+      "file": "ArcGCS_1.0.6.dmg",
+      "size": 241238389,
+      "sha256": "680a55bbaf55784dce1444a8f7033f942ed442bda921561a6cce0c5aa014f32f",
+      "url": "https://github.com/a5507203/navlyn/releases/download/arc-gcs-2026-11-11/ArcGCS_1.0.6.dmg"
+    },
+    "android": {
+      "version": "1.0.18",
+      "file": "ArcGCS_1.0.18.apk",
+      "size": 49361632,
+      "sha256": "4c5ed555476521afe132395043faf5edfaff88231efe8ef8b49f0f84b2a904e1",
+      "url": "https://github.com/a5507203/navlyn/releases/download/arc-gcs-2026-11-11/ArcGCS_1.0.18.apk"
+    }
+  }
+}

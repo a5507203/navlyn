@@ -2,9 +2,13 @@ const HTTP_PROTOCOLS = new Set(['http:', 'https:']);
 
 export const ARC_GCS_SUPPORT_EMAIL = 'support@navlyn.com';
 export const ARC_GCS_DOWNLOAD_PAGE_PATH = '/downloads/arc-gcs';
-export const ARC_GCS_DOWNLOAD_VERSION = 'v1.0.0';
 
 export type ArcGcsDownloadPlatform = 'windows' | 'macos' | 'android';
+export const ARC_GCS_DOWNLOAD_VERSIONS: Record<ArcGcsDownloadPlatform, string> = {
+  windows: 'v1.0.6',
+  macos: 'v1.0.6',
+  android: 'v1.0.18',
+};
 export type ArcGcsDownloadUrls = Record<
   ArcGcsDownloadPlatform,
   string | undefined

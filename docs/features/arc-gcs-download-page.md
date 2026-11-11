@@ -1,5 +1,19 @@
 # ARC GCS 下载页
 
+## 当前生效规则（2026-11-11）
+
+- 官网平台入口仅显示 Windows、Android；macOS 按钮继续保持移除，DMG 仍作为独立发布资产准备。
+- Windows / macOS 安装包版本为 `1.0.6`，Android 为 `1.0.18`；版本按平台分别维护在 `ARC_GCS_DOWNLOAD_VERSIONS`，不再假设三平台版本相同。
+- Banner 的旧版号已从背景图移除，标题与按钮版本使用真实 DOM 文本，避免更新后仍显示 `v1.0.0`。
+- 发布标签为 `arc-gcs-2026-11-11`，文件名、下载 URL、大小和 SHA-256 记录在 `docs/references/arc-gcs-installers-2026-11-11.json`。校验值用于维护核对，不放入公众 Release 正文。
+- 新版已获确认公开发布并标记为 Latest；官网三个 Repository Variables 尚未切换，新代码尚未部署。后续更新变量并重新构建部署官网，保留旧 Release 供回滚。
+- 三份文件已计算校验值；EXE 内部版本为 1.0.6，APK manifest 为 1.0.18（ARM64）。DMG 版本按提供的文件名登记，未在 macOS 安装验证。
+- 下载页构建和组件测试验证两平台独立版本、macOS 按钮持续缺席及原有 FAQ 行为；上线后需核对公开资产及官网按钮实际下载地址。
+- 本次验证：18 个测试文件、72 项测试通过（降低为两 worker，避免初次全并发时路由加载超时）；生产构建通过。使用新版 URL 构建的页面在 1440/768/390px 无横向溢出，中英文按钮版本及地址正确，macOS 按钮未出现。GitHub 草稿内三份资产大小和 SHA-256 与本地清单一致。截图保存在本地忽略目录 `output/releases/`，临时预览服务已关闭。
+- `hero-clean-{1280,1920,2560}.webp` 来自内置 imagegen 对旧 Banner 的局部修复，提示为“仅移除白色 Download the latest ARC GCS v1.0.0 行，恢复背景，保留其他内容”；随后转换为响应式 WebP。
+
+## 初版设计记录（历史，冲突时以上方当前规则为准）
+
 ## Concept Brief
 
 ### 当前阶段判断
