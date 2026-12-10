@@ -46,7 +46,7 @@ describe('SiteLayout navigation', () => {
     const desktopLink = within(header as HTMLElement).getByRole('link', {
       name: '觅影 (在新标签页打开)',
     });
-    expect(desktopLink).toHaveAttribute('href', 'http://47.107.185.207/ai-module/');
+    expect(desktopLink).toHaveAttribute('href', 'http://47.84.9.225/ai-module/');
     expect(desktopLink).toHaveAttribute('target', '_blank');
     expect(desktopLink).toHaveAttribute('rel', 'noreferrer');
 
@@ -55,7 +55,7 @@ describe('SiteLayout navigation', () => {
     const mobileLink = within(drawer).getByRole('link', {
       name: '觅影 (在新标签页打开)',
     });
-    expect(mobileLink).toHaveAttribute('href', 'http://47.107.185.207/ai-module/');
+    expect(mobileLink).toHaveAttribute('href', 'http://47.84.9.225/ai-module/');
     expect(mobileLink).toHaveAttribute('target', '_blank');
     expect(mobileLink).toHaveAttribute('rel', 'noreferrer');
   });

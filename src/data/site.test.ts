@@ -12,7 +12,7 @@ describe('primary navigation information architecture', () => {
     expect(navShape).toEqual([
       ['home', '/', false],
       ['arc', '/arc-os', false],
-      ['miying', 'http://47.107.185.207/ai-module/', true],
+      ['miying', 'http://47.84.9.225/ai-module/', true],
       ['air', '/air', false],
       ['sea', '/sea', false],
       ['partners', '/partners', false],

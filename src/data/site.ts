@@ -56,7 +56,7 @@ export const siteNavItems: SiteNavItem[] = [
   {
     key: 'miying',
     label: '觅影',
-    path: 'http://47.107.185.207/ai-module/',
+    path: 'http://47.84.9.225/ai-module/',
     iconKey: 'miying',
     external: true,
   },
